@@ -39,7 +39,7 @@ body{
 }
 
 .search-input{
-    flex: 1;
+    flex: 2;
     padding: 10px;
     border: none;
     border-radius: 5px;
